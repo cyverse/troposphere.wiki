@@ -1,6 +1,37 @@
-# 1/DLI
+# Data Layer Improvements (1/DLI)
 
-## Data Layer Improvements
+(button) status: draft
 
-status: draft
+- Name: https://github.com/cyverse/troposphere/wiki/1-DLI
+- Status: draft
+- Editor: Andrew Lenards @lenards / lenards@cyverse.org
+- Contributors: ...
+
+Data Layer Improvements (DLI) defines a process for replacing the existing [Flux](https://facebook.github.io/flux/docs/in-depth-overview.html) implementation handling data within the [Troposphere](https://cyverse.github.io/atmosphere-guides/project_contribution_guide.html#troposphere-ui) user interface to [Atmosphere(1)](https://cyverse.github.io/atmosphere-guides/project_contribution_guide.html#what-is-atmosphere) and improving the overall handling of response data from the Atmosphere (1) API. 
+
+# Change Process
+
+This specification models the Consensus-Oriented Specification System (COSS) (see "[Consensus-Oriented Specification System](https://rfc.unprotocols.org/spec:2/COSS/)"). Changes shall be in accordance with the statements outlined in COSS.
+
+# Language
+
+The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as described in RFC 2119 (see "[Key words for use in RFCs to Indicate Requirement Levels](https://tools.ietf.org/html/rfc2119)").
+
+# Goals
+
+DLI aims to remove the existing Flux implementation and replace it with a robust 
+
+The specific goals for this Specification are to:
+- Ensure there is a distinction between a data fetch returning "no data" and a data fetch resulting in "error" (sometimes called the "Null Data Render" pattern).
+- Provide a solution to Instance state _"flop back"_ (where an operation is requested & subsequent polling responses put the Instance **back** into a _final_ state).
+- Give developers more control during debugging
+- Reduce the number of lines of code & complexity (e.g. "boilerplate")
+
+# Quality Aspirations
+
+The goal of DLI is to increase the "testability" of the data layer and the components that depend on values held & returned by the data layer.  We define "high quality" primarily thus:
+
+- the code is easy to read and understand (even if you are not familiar with the libraries, frameworks, & patterns).
+- the code is easy to reuse, either in partial or constituent definitions.
+- the code is easy to write correctly, and errors are rapidly found/fixed.
 
