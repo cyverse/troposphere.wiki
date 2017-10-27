@@ -20,7 +20,7 @@ The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "S
 
 # Goals
 
-DLI aims to remove the existing Flux implementation and replace it with a robust 
+DLI aims to remove the existing Flux implementation and replace it with a robust implementation.
 
 The specific goals for this Specification are to:
 - Ensure there is a distinction between a data fetch returning "no data" and a data fetch resulting in "error" (sometimes called the "Null Data Render" pattern).
