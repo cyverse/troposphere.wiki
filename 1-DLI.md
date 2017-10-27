@@ -3,6 +3,7 @@
 (button) status: draft
 
 - Name: https://github.com/cyverse/troposphere/wiki/1-DLI
+- URI: `troposphere/spec:1/DLI`
 - Status: draft
 - Editor: Andrew Lenards @lenards / lenards@cyverse.org
 - Contributors: ... _(please add as one edits)_
@@ -35,3 +36,23 @@ The goal of DLI is to increase the "testability" of the data layer and the compo
 - the code is easy to reuse, either in partial or constituent definitions.
 - the code is easy to write correctly, and errors are rapidly found/fixed.
 
+# Common Problems
+
+With this Specification we minimally aim to address a problems associated with the existing data layer; while enabling agility, rapid feature development, and a better development experience. Some common problems are:
+
+- Null Data ... Error? No Data? Who knows?
+- "Flop Back"
+- ... 
+
+
+# Provision Replacement
+
+The new data layer should resolve current issues and position the PROJECT (Troposphere) in a position to deliver value to the supported community.
+
+# Determination
+
+... steps for review
+
+# The "Nirav" Rule
+
+# 
