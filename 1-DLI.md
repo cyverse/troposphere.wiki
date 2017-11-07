@@ -106,7 +106,7 @@ Optimistic Updates:
 
 # Provision Replacement
 
-The new data layer should resolve current issues and position the PROJECT (Troposphere) in a position to deliver value to the supported community.
+The new data layer should resolve current issues and position the PROJECT (Troposphere) in a way to deliver value to the supported community.
 
 # Determination
 
