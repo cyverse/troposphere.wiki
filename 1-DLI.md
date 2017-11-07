@@ -105,6 +105,10 @@ Error Handling:
 
 ## Managing/Evicting Cache
 
+A common problem is that a situation is requested by the community member where we need to "purge" all cached data. We do have some semantics within the existing `stores` to attempt this. However, results can be unpredictable and clumsy. Singling out a specific value to "purge", or _evict_, is a bit harder (and, often, forces a full "purge"). 
+
+A solution for managing cached data and allowing for fine-grain control for eviction would enable a more robust data layer.
+
 Caching:
 - **MUST** be able to cache data
 - **MUST** be able to retrieve from cache
@@ -144,16 +148,8 @@ Caching:
 - **MUST** be able to when data is already present
 - **MUST** be able to distinguish when data was cached or fetched
 
-# Provision Replacement
+
+# Provisional Replacement
 
 The new data layer should resolve current issues and position the PROJECT (Troposphere) in a way to deliver value to the supported community.
 
-# Determination
-
-... steps for review
-
-# The "Nirav" Rule
-
-
-
-# 
