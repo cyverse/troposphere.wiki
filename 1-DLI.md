@@ -58,10 +58,31 @@ The goal of DLI is to increase the "testability" of the data layer and the compo
 
 With this Specification we minimally aim to address a problems associated with the existing data layer; while enabling agility, rapid feature development, and a better development experience. Some common problems are:
 
-- Null Data ... Error? No Data? Who knows?
-- "Flop Back"
-- ... 
+- Fetching problems (Null Data Render, etc.)
+- Issues Managing Optimistic state ("Flop Back")
+- Handling Error States
+- Managing, Evicting Cache
+- Dealing with large resultsets 
+- Avoid re-fetching data
 
+## Fetching problems (Null Data Render, etc.)
+ ... Error? No Data? Who knows?
+- Fetching Conveyance
+
+## Issues Managing Optimistic state ("Flop Back")
+- Optimistic Updates
+
+## Handling Error States
+- Error Handling
+
+## Managing/Evicting Cache
+- Caching
+
+## Dealing with large resultsets 
+- Filtering & Pagination
+
+## Avoid re-fetching data
+- Caching
 
 # Provision Replacement
 
