@@ -153,3 +153,4 @@ Caching:
 
 The new data layer should resolve current issues and position the PROJECT (Troposphere) in a way to deliver value to the supported community.
 
+A replacement must address the Goals stated in this document. It must help resolve the stated common problems. 
