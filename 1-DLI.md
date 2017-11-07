@@ -65,14 +65,34 @@ With this Specification we minimally aim to address a problems associated with t
 - Dealing with large resultsets 
 - Avoid re-fetching data
 
-## Fetching problems (Null Data Render, etc.)
- ... Error? No Data? Who knows?
-- Fetching Conveyance
+## Problem: Fetching problems (Null Data Render, etc.)
+
+The "Null Data Render" pattern implemented in the current data layer makes it so the application can be progressively rendered as data is received asynchronously. However, the "lack" is used to _mean_ that a component **might** be waiting for a fetch to return, or there might not be any data to return, or there may be an error (and nothing will be returned). 
+
+A solution to this common problem could be called **"Fetching Conveyance"**. 
+
+Fetching Conveyance:
+- **MUST** be able to indicate when data is being fetched
+- **MUST** be able to indicate when data was found
+- **MUST** be able to indicate when data was **NOT** found
+- **MUST** be able to indicate when data already exists, but could be refreshed
 
 ## Issues Managing Optimistic state ("Flop Back")
-- Optimistic Updates
+
+A common problem is that an Instance in a final state can _"flop back"_ to _**that**_ final state when an operation is requested on it. So, this is related to trying to inject eager state transitions into the user interface and then have polling responses clobber (overwrite) them. 
+
+A solution to this would be to make it easy to define "optimistic updates". Some stores in the currently implementation define optimistic updates, but their definition and managing has been a source of bugs and issues. Providing "optimistic updates" would also be a significant enabling feature for indicating progress, transition, and pending actions on resources. 
+
+Optimistic Updates:
+- **MUST** be able to inject data into the application before server confirmation
+- **MUST** be able to manage when data is _optimistic_ (e.g. being created, updated, or deleted)
+- **MUST** be able to reconcile success & failure of operations
+  - On success, it **MUST** be possible to merge results with optimistic data to reflect the latest state of the system.
+  - On failure, it **MUST** be: know of the failure, roll back prior to merge, offer to retain optimistic data
+
 
 ## Handling Error States
+
 - Error Handling
 
 ## Managing/Evicting Cache
