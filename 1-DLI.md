@@ -65,7 +65,7 @@ With this Specification we minimally aim to address a problems associated with t
 - Issues Managing Optimistic state ("Flop Back")
 - Handling Error States
 - Managing, Evicting Cache
-- Dealing with large resultsets 
+- Dealing with large result sets 
 - Avoid re-fetching data
 
 ## Problem: Fetching problems (Null Data Render, etc.)
@@ -96,12 +96,19 @@ Optimistic Updates:
 
 ## Handling Error States
 
-- Error Handling
+A common problem is that a fetch of data has failed. The components see this as "no data" returned, and enter into an infinite "spinning loader" view. The data is not being fetched by a "retry", so the view will remain  "spinning" until the community member runs out of patience and refreshes (or closes the tab). 
+
+Error Handling:
+- **MUST** be able to indicate when errors have occurred
+- **MUST** be able to communicate errors back to the community member
+- **MUST** be able to offer server error messages in an understandable context to assist in a corrective action
+
+
 
 ## Managing/Evicting Cache
 - Caching
 
-## Dealing with large resultsets 
+## Dealing with large result sets 
 - Filtering & Pagination
 
 ## Avoid re-fetching data
@@ -116,5 +123,7 @@ The new data layer should resolve current issues and position the PROJECT (Tropo
 ... steps for review
 
 # The "Nirav" Rule
+
+
 
 # 
