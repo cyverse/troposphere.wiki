@@ -103,16 +103,46 @@ Error Handling:
 - **MUST** be able to communicate errors back to the community member
 - **MUST** be able to offer server error messages in an understandable context to assist in a corrective action
 
-
-
 ## Managing/Evicting Cache
-- Caching
 
-## Dealing with large result sets 
-- Filtering & Pagination
+Caching:
+- **MUST** be able to cache data
+- **MUST** be able to retrieve from cache
+  - (this included filtered & paginated data)
+- **MUST** be able to distinguish when data was cached or fetched
+  - (relates to Fetching Conveyance)
+- **MUST** be able to invalidate cache
+
+Functionality related to invalidating cache could be expanding to allow for "whole application" invalidation and "per view" 
+invalidation. For the purposes of discussing this aspect of caching, we will make the following definitions:
+- "whole application" invalidation is called _global cache invalidation_
+- "per view" invalidation is called _local cache invaldiation_
+
+When consisting _global cache invalidation_, a set of "rules" MAY emerge. Examples could be: _Refetching (all) data every H hours_. This rule might have variations limited what data is refetched or on what time-duration the refetch happens.
+
+When consisting _local cache invalidation_, a set of "rules" MAY map to views that **MUST** be refetched. Example could be: Refetching data is **REQUIRED** every time the community member navigates to the view (like, a dashboard or allocation _usage_ view).
+
+## Dealing with "large" result sets 
+
+A common problem is that a Image is searched for and the results are so numerous that they cannot be rendered within a single page. Many resources modeled by the API will present the user interface with result sets that are difficult to render in a single page. 
+
+It **MUST** be possible to narrow the count of result sets. It **MUST** be possible to present result sets in an "explorable" manner, such that a community member could "page through" the resources to find the one they are looking for.
+
+Filtering & Pagination:
+- **MUST** be able to query represented by data (predicate form)
+- **MUST** be able to get partial results, by parameter (pages)
+  - this includes `pageSize` and start/stop indices
+- **MUST** provide strategy for traditional pagination, along with infinite scrolling
+- **MUST** provide strategy to inject new data into views
+  - (related to Optimistic Updates)
 
 ## Avoid re-fetching data
-- Caching
+
+A common problem is fetching data that is already present within the application. 
+
+Caching:
+- **MUST** be able to when data is already present
+- **MUST** be able to distinguish when data was cached or fetched
 
 # Provision Replacement
 
