@@ -5,8 +5,11 @@
 - Name: https://github.com/cyverse/troposphere/wiki/1-DLI
 - URI: `troposphere/spec:1/DLI`
 - Status: draft
-- Editor: Andrew Lenards @lenards / lenards@cyverse.org
-- Contributors: Julian Pistorius @julianp; ... _(please add as one edits)_
+- Editor: Andrew Lenards [@lenards](https://github.com/lenards) / lenards@cyverse.org
+- Contributors: 
+  - Julian Pistorius [@julianp](https://github.com/julianp)
+  - Jason Hansen [@jchansen](https://github.com/jchansen)
+  - ... _(please add as one edits)_
 
 Data Layer Improvements (DLI) defines a process for replacing the existing [Flux](https://facebook.github.io/flux/docs/in-depth-overview.html) implementation handling data within the [Troposphere](https://cyverse.github.io/atmosphere-guides/project_contribution_guide.html#troposphere-ui) user interface to [Atmosphere(1)](https://cyverse.github.io/atmosphere-guides/project_contribution_guide.html#what-is-atmosphere) and improving the overall handling of response data from the Atmosphere (1) API. 
 
