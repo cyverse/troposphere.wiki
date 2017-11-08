@@ -91,7 +91,7 @@ Optimistic Updates:
 - **MUST** be able to manage when data is _optimistic_ (e.g. being created, updated, or deleted)
 - **MUST** be able to reconcile success & failure of operations
   - On success, it **MUST** be possible to merge results with optimistic data to reflect the latest state of the system.
-  - On failure, it **MUST** be: know of the failure, roll back prior to merge, offer to retain optimistic data
+  - On failure, it **MUST**: know of the failure, roll back prior to merge, offer to retain optimistic data
 
 
 ## Handling Error States
